@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEPIA - Step into the Utopia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <meta name="description" content="STEPIA is an innovative pedometer app that gamifies your walking habits. Join weekly leagues, compete with rivals, and unlock a healthier lifestyle.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">STEPIA</div>
+        <div class="lang-selector">
+            <select id="languageSelect" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="ja">日本語</option>
+                <option value="ko">한국어</option>
+            </select>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 id="heroTitle">Walk to Win.<br>Step into the Utopia.</h1>
+            <p id="heroDesc">Turn your daily steps into a competitive game. Join the league, track your progress, and level up your life.</p>
+            <div class="store-buttons">
+                <a href="#" class="store-btn">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store">
+                </a>
+                <a href="#" class="store-btn">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="phone-mockup">
+                <img src="assets/home.jpg" alt="App Screenshot" class="mockup-img">
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">🏆</div>
+            <h3 id="feature1Title">Weekly Leagues</h3>
+            <p id="feature1Desc">Compete with 30 players worldwide. Finish in the top 7 to promote to the next tier.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🗾</div>
+            <h3 id="feature2Title">Tokaido Journey</h3>
+            <p id="feature2Desc">Track your lifetime steps along the historic route from Nihonbashi to Kyoto.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3 id="feature3Title">Privacy First</h3>
+            <p id="feature3Desc">Your health data stays secure. We only sync what's needed for the leaderboard.</p>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2 id="galleryTitle">Experience STEPIA</h2>
+        <div class="screenshot-grid">
+            <div class="screenshot-item">
+                <img src="assets/home.jpg" alt="Home Screen">
+                <span id="screen1Name">Home</span>
+            </div>
+            <div class="screenshot-item">
+                <img src="assets/league.jpg" alt="League Screen">
+                <span id="screen2Name">League</span>
+            </div>
+            <div class="screenshot-item">
+                <img src="assets/analytics.jpg" alt="Analytics Screen">
+                <span id="screen3Name">Analytics</span>
+            </div>
+            <div class="screenshot-item">
+                <img src="assets/profile.jpg" alt="Profile Screen">
+                <span id="screen4Name">Profile</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2 id="faqTitle">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <h3 id="faq1Q">How do I join a league?</h3>
+                <p id="faq1A">Just walk! Once you have basic activity and sign in, you'll be automatically matched into a room with 29 others of similar skill level.</p>
+            </div>
+            <div class="faq-item">
+                <h3 id="faq2Q">Is the step count real-time?</h3>
+                <p id="faq2A">Yes, the app syncs with Apple Health or Google Health Connect every few seconds while open to ensure your rank is always up to date.</p>
+            </div>
+            <div class="faq-item">
+                <h3 id="faq3Q">Can I use it for free?</h3>
+                <p id="faq3A">Absolutely. The core league and journey features are free. Pro and Premium plans offer extra motivation and ad-free experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="premium-section">
+        <h2 id="premiumTitle">Unlock STEPIA Pro</h2>
+        <p id="premiumDesc">Get 1.2x EXP boost, exclusive badges, and an ad-free experience.</p>
+        <button class="cta-button" id="premiumBtn">Start 7 Days Free Trial</button>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="privacy.html" id="linkPrivacy">Privacy Policy</a>
+            <a href="terms.html" id="linkTerms">Terms of Service</a>
+            <a href="mailto:devbyryosuke2025@gmail.com" id="linkContact">Contact Us</a>
+        </div>
+        <p>&copy; 2026 Shivio. All rights reserved. <br> <span style="font-size: 0.8rem; opacity: 0.6;">devbyryosuke2025@gmail.com</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
